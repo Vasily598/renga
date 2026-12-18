@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RengaPlugin>
+  <Name>Резак</Name>
+  <Version>1.6</Version>
+  <Copyright>2026</Copyright>
+  <RequiredAPIVersion>2.51</RequiredAPIVersion>
+  <PluginFilename>RengaCutter.dll</PluginFilename>
+  <Vendor>Codex</Vendor>
+  <PluginType>Net</PluginType>
+</RengaPlugin>
