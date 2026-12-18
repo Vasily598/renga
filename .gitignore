@@ -1,0 +1,26 @@
+# Local SDK and compiled output
+/sdk/
+/build/
+/Ready/
+/dist/
+*.tlb
+*.dll
+*.exe
+*.pdb
+*.zip
+*.7z
+*.msi
+
+# IDE files and local projects
+.vs/
+.idea/
+bin/
+obj/
+*.user
+*.suo
+*.log
+*.rnp
+*.rnt
+*.ifc
+Thumbs.db
+Desktop.ini
